@@ -5,18 +5,12 @@
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,html,css,react,nextjs,tailwind,vite,nodejs" height="32" alt="C#, .NET, TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Node.js">
-    <br>
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,vercel,githubactions,bash,powershell" height="32" alt="Docker, Kubernetes, AWS, Azure, Vercel, GitHub Actions, Bash, PowerShell">
-    <br>
-    <img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,vscode,visualstudio,rider,figma" height="32" alt="Git, GitHub, Bitbucket, Postman, VS Code, Visual Studio, Rider, Figma">
-    <br>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,postgres,redis,rabbitmq,kafka,docker,aws,azure,githubactions" height="32" alt="C#, .NET, TypeScript, React, PostgreSQL, Redis, RabbitMQ, Kafka, Docker, AWS, Azure, GitHub Actions">
 </p>
 
-Backend engineer with 2+ years in C# and .NET, working on loyalty, rewards and marketplace
-platforms at Coaliza, where transactions and balances have to stay consistent. Computer
-Science student at UNISAGRADO.
+I build .NET backends for loyalty, rewards and marketplace platforms at Coaliza, where
+transactions and balances have to stay consistent. There, I cut the response time of a
+product catalog from about **25 to 7 seconds**.
 
 Outside work, I build open-source systems that behave predictably when something fails:
 modular monoliths, queues and event-driven flows. Three of them come first below, followed
@@ -104,10 +98,6 @@ I contributed to its development and production launch in 2025 as a full-stack d
 - Improved API response performance by about **30%** and frontend component reuse by about
   **20%**
 
-**LL Tecnologia Solar** · IT Intern · Jul 2024 – Oct 2024
-
-- Handled customer requests, quotes and administrative routines
-
 ## Education & Community
 
 - **Bachelor's degree in Computer Science**, UNISAGRADO — Jan 2025 – Dec 2028 (expected)
@@ -116,17 +106,13 @@ I contributed to its development and production launch in 2025 as a full-stack d
 
 ## Stack
 
-- **Primary:** C#/.NET, ASP.NET Core, Entity Framework Core, Dapper
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Node.js, HTML, CSS, Tailwind CSS
-- **APIs:** REST, OpenAPI/Swagger, SignalR, webhooks
-- **Architecture:** Clean Architecture, modular monolith, Vertical Slice Architecture, DDD,
-  event-driven, Outbox, ADR
-- **Data & messaging:** SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ,
-  Apache Kafka
-- **Testing:** xUnit, Moq, Testcontainers, Vitest, Playwright, Postman, Hoppscotch
-- **Infra:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions, CI/CD, Vercel
-- **Practices:** SOLID, Clean Code, Design Patterns, Scrum
-- **Tooling:** Git, GitHub, Bitbucket, Visual Studio, Rider, VS Code, Bash, PowerShell, Figma
+- **Backend:** C#/.NET, ASP.NET Core, Entity Framework Core, Dapper, SignalR
+- **Architecture:** modular monolith, Clean Architecture, Vertical Slice Architecture, DDD,
+  event-driven, Outbox
+- **Data & messaging:** SQL Server, PostgreSQL, MongoDB, Redis, RabbitMQ, Apache Kafka
+- **Testing:** xUnit, Moq, Testcontainers, Playwright
+- **Cloud & delivery:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions
+- **Frontend:** TypeScript, React, Next.js
 
 ## What I Think About
 
