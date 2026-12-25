@@ -7,7 +7,9 @@ São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzin
 <p align="left">
     <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,html,css,react,nextjs,tailwind,vite,nodejs" height="32" alt="C#, .NET, TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Node.js">
     <br>
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,vercel,git,github,githubactions,bitbucket,postman,bash,powershell,vscode,visualstudio,rider,figma&perline=16" height="32" alt="Docker, Kubernetes, AWS, Azure, Vercel, Git, GitHub, GitHub Actions, Bitbucket, Postman, Bash, PowerShell, VS Code, Visual Studio, Rider, Figma">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,vercel,githubactions,bash,powershell" height="32" alt="Docker, Kubernetes, AWS, Azure, Vercel, GitHub Actions, Bash, PowerShell">
+    <br>
+    <img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,vscode,visualstudio,rider,figma" height="32" alt="Git, GitHub, Bitbucket, Postman, VS Code, Visual Studio, Rider, Figma">
     <br>
     <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
 </p>
