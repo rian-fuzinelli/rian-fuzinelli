@@ -17,7 +17,8 @@ UNISAGRADO, I helped launch two web applications in production, with API respons
 consistency, data integrity and predictable behavior come before clever code: a wrong points
 balance is a broken promise to a customer, not a cosmetic bug.
 
-Coaliza's applications run on AWS, Docker and microservices. Outside work, I go deeper into
+Coaliza's platform is multi-tenant and runs on AWS and Docker, so every change has to be safe
+for more than one client at a time. Outside work, I go deeper into
 the problems I find most interesting — modular monoliths, event-driven flows and systems
 that recover from failure — through open-source projects, built the way I'd want them in
 production: design decisions written down, performance claims backed by measurements, and
@@ -98,7 +99,7 @@ I contributed to its development and production launch in 2025 as a full-stack d
 - Implement and evolve loyalty and rewards rules, keeping transactions and system flows
   consistent
 - Model data and optimize SQL Server queries for integrity, performance and reliability
-- Support applications on AWS, Docker and microservices, and deliver through Azure DevOps
+- Support a multi-tenant platform on AWS and Docker, and deliver through Azure DevOps
   and CI/CD pipelines
 
 **UNISAGRADO** · Full-Stack Software Developer · Feb 2025 – Nov 2025
