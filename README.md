@@ -168,9 +168,19 @@ testing, deployment, maintenance and continuous improvement.
 - **Cloud & delivery:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions
 - **Frontend:** TypeScript, React, Next.js
 
-## What I Think About
+## The Problem I Keep Coming Back To
 
-The happy path of a backend is rarely the hard part. The interesting question is what
-happens when the process stops halfway, the message arrives twice or the payment gateway
-does not answer. That's what I work on in my projects, and what loyalty platforms demand:
-points are only worth something if the numbers are right.
+Points, balances and invoices look simple until something fails halfway. A process stops
+between two writes, a message arrives twice, a payment gateway doesn't answer, and the system
+still has to know what happened. The interesting engineering problem is the layer between a
+business rule that works on paper and one that survives production: idempotency, transactions,
+retries, tenant isolation, and a record of what was done.
+
+My projects approach it from different directions — `Subscribely` on money, where a retry must
+never charge twice; `Pipely` on long-running work, where a crash must not lose an execution;
+`RelayFox` on the traffic between systems, where you need to see what was really sent before
+you can fix it.
+
+Loyalty, rewards and marketplace platforms are where I face this at work, and knowing those
+domains helps. What I want to be good at is the part that carries over to any of them:
+backends whose numbers still add up after a failure.
