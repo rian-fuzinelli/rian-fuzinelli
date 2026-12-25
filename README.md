@@ -30,47 +30,90 @@ in the order I'd suggest reading them; the fourth is a team project running in p
 **[github.com/rianfuzinelli/Pipely](https://github.com/rianfuzinelli/Pipely)**
 · MIT · [live playground](https://rianfuzinelli.github.io/Pipely/)
 
-Solo-built project. Self-hosted workflow automation: you draw a flow on a visual canvas, and
-it runs on a schedule, a folder change, a webhook or a click. .NET 10, Next.js, RabbitMQ and
-SQLite.
+Solo-built project. A self-hosted workflow automation tool: you draw a flow on a visual
+canvas, publish it as an immutable version, and it runs on a schedule, a folder change, a
+webhook or a click. The API saves each execution before queueing it on RabbitMQ, and a
+separate .NET 10 Worker walks the graph in topological order, recording the input, output
+and logs of every node and streaming progress to a Next.js interface over SignalR.
 
-Executions are saved, queued on RabbitMQ and run by a separate Worker, which confirms the
-message only when the run ends. If the Worker stops, the execution continues after the last
-node that finished. A manual run starts in **19 ms at p95**, measured over 100 sequential
-runs, against a requirement of under 2 s.
+This is the project about asynchronous execution, where `RelayFox` below is about module
+boundaries and security. The Worker acknowledges a message only when the run ends, so an
+execution interrupted by a crash is delivered again and continues after the last node that
+finished. The cost is documented rather than hidden: the interrupted node runs again, so an
+HTTP POST can happen twice. Nodes retry with exponential backoff, credentials are encrypted
+at rest, and new node types plug in through a .NET SDK. SQLite keeps the installation free of
+a database server, at the price of a single Worker per host.
+
+Reviewing the failure paths exposed real bugs, each now fixed and covered by a test: a saved
+execution that was never queued if the caller disconnected, malformed messages that could
+hold a slot until the Worker stopped, and a webhook body limit that chunked requests
+bypassed. CI runs 126 .NET tests and 17 Playwright tests against the full Docker stack, then
+a latency benchmark that fails the build above 2 s: a manual run starts in **19 ms at p95**
+over 100 sequential runs.
 
 ## RelayFox
 
 **[github.com/rianfuzinelli/RelayFox](https://github.com/rianfuzinelli/RelayFox)**
 · MIT · [live page](https://rianfuzinelli.github.io/RelayFox/)
 
-Solo-built project. A self-hostable lab for testing and debugging HTTP APIs and webhooks:
-capture inboxes, a mock server, replay and a real-time timeline. .NET 10, PostgreSQL,
-SignalR and React 19.
+Solo-built project. A self-hostable lab for testing, monitoring and debugging HTTP APIs and
+webhooks: public inboxes that capture any request byte for byte, a request studio, a
+rule-based mock server, replay against your own machine, and a real-time timeline that links
+each event to what it caused. .NET 10 and PostgreSQL on the backend, React 19 and TypeScript
+on the frontend.
 
-A modular monolith in vertical slices, where each module owns its PostgreSQL schema and talks
-to the others only through contracts and integration events. Secrets are encrypted at rest,
-and outbound requests go through a guarded client that reduces SSRF exposure.
+It is a modular monolith in vertical slices: nine modules, each owning its endpoints, domain
+and PostgreSQL schema, talking to each other only through contracts and in-process
+integration events. The timeline is built from those events instead of reading other modules'
+tables, and a unique index makes duplicate deliveries harmless. The TypeScript client is
+generated from the OpenAPI document, and CI fails when the two drift apart. SignalR scales out
+through a Redis backplane.
+
+This is the project to read for security decisions. A tool that sends requests on a user's
+behalf is an SSRF risk, so checking the URL is not enough: the connection itself resolves DNS,
+validates every returned address and connects only to a validated one, which closes the door
+to DNS rebinding and unsafe redirects. A later fix stopped credentials from following a
+redirect to another origin. Secrets are encrypted at rest and masked in the history. **623
+.NET tests** cover it, with integration tests against real PostgreSQL and Redis containers.
 
 ## QueryLet
 
 **[github.com/rianfuzinelli/QueryLet](https://github.com/rianfuzinelli/QueryLet)**
 · MIT · [use it online](https://rianfuzinelli.github.io/QueryLet/)
 
-Solo-built project. A SQL formatter for seven dialects that runs entirely in the browser, so
-your SQL never leaves your machine. React 19 and TypeScript, with an optional .NET 10 API.
+Solo-built project. A SQL formatter for seven dialects, including T-SQL, PostgreSQL and
+PL/SQL, that runs entirely in the browser: formatting happens in a Web Worker, and the SQL
+never leaves your machine. Built with React 19 and TypeScript, with an optional .NET 10 API
+for saving and sharing queries.
 
-After every format, a lexical scanner compares input and output and warns if anything other
-than whitespace and keyword case changed. 9 ADRs explain the design.
+Where the two projects above are about distributed work and boundaries, this one is about not
+trusting a dependency blindly. A formatter that silently changes a string or drops a comment
+is worse than none, so every result goes through a lexical scanner that compares input and
+output and warns if anything beyond whitespace and keyword case changed. The check itself had
+a blind spot: `- -1` could become `--1`, turning code into a comment. The scanner now compares
+the kind of each segment, and the case is pinned by a test.
+
+The API keeps four modules in a single PostgreSQL database, so deleting an account removes
+queries, collections and share links in one transaction; an architecture test fails the build
+if a module reaches past another's contracts. It has 230 tests, 106 of them integration tests
+on real PostgreSQL. 9 ADRs record each decision with the alternatives rejected, and the known
+limitations are listed in the README.
 
 ## SINPROBAU
 
 **[sinprobauru.com.br](https://sinprobauru.com.br/)**
 · in production · university extension project
 
-Team project, built through UNISAGRADO. The portal of the teachers' union of Bauru, Brazil,
-with news, collective agreements, membership and a virtual member card, on Laravel and MySQL.
-I contributed to its development and production launch in 2025 as a full-stack developer.
+Team project, built through UNISAGRADO. The institutional portal of the teachers' union of
+Bauru, Brazil, running on Laravel and MySQL. Teachers follow union news, look up the
+collective agreements for five categories, from basic to higher education, apply for
+membership through a multi-step form and access a virtual member card. The union publishes
+its own content through the portal.
+
+This is the project about real users. Where the three above are mine from the first commit,
+this one meant working with a team on software that an organization relies on. I contributed
+to its development and production launch in 2025 as a full-stack developer, taking part in
+testing, deployment, maintenance and continuous improvement.
 
 ## Also public
 
