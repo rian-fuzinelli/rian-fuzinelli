@@ -1,6 +1,6 @@
 # Rian Fuzinelli
 
-**Backend Software Engineer | Loyalty & Rewards Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET · TypeScript**
+**Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET · TypeScript**
 
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
@@ -12,8 +12,8 @@ São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzin
     <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
 </p>
 
-2+ years building corporate systems in C# and .NET. Today I work on loyalty and rewards
-platforms at Coaliza: REST APIs, business rules and SQL Server, where transactions and
+2+ years building corporate systems in C# and .NET. Today I work on loyalty, rewards and
+marketplace platforms at Coaliza: REST APIs, business rules and SQL Server, where transactions and
 balances have to stay consistent. In 2025 I also helped ship two web applications to
 production as a full-stack developer at UNISAGRADO, where I am also studying for a
 Bachelor's degree in Computer Science.
@@ -113,6 +113,7 @@ input and output and warns if anything other than whitespace and keyword case ch
 - Build and maintain REST APIs in C# and ASP.NET Core
 - Implement and evolve business rules for loyalty and rewards engines, keeping transactions
   and system flows consistent
+- Contribute to the backend of marketplace platforms
 - Model data, write queries and optimize operations in SQL Server, with a focus on
   integrity, performance and reliability
 - Support applications running on AWS, Docker and microservices
