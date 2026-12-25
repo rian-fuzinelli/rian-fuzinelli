@@ -10,10 +10,12 @@ São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzin
 
 Building .NET backends for platforms where transactions and balances have to add up:
 loyalty, rewards and marketplace systems at Coaliza, from business rules and REST APIs to
-SQL Server performance — including a product catalog whose response time went from about
-**25 to 7 seconds** — plus two web applications launched in production through UNISAGRADO.
-In this kind of system, consistency, data integrity and predictable behavior come before
-clever code: a wrong points balance is a broken promise to a customer, not a cosmetic bug.
+SQL Server performance. There, I cut the response time of a product catalog from about
+**25 to 7 seconds** and automated the export of records to PDF, replacing manual work. At
+UNISAGRADO, I helped launch two web applications in production, with API responses about
+**30%** faster and about **20%** more frontend component reuse. On loyalty platforms,
+consistency, data integrity and predictable behavior come before clever code: a wrong points
+balance is a broken promise to a customer, not a cosmetic bug.
 
 Coaliza's applications run on AWS, Docker and microservices. Outside work, I go deeper into
 the problems I find most interesting — modular monoliths, event-driven flows and systems
@@ -89,6 +91,8 @@ I contributed to its development and production launch in 2025 as a full-stack d
 
 - Cut product catalog response time from about **25 to 7 seconds** by eliminating N+1 queries
   and improving SQL Server indexes and sorting in Dapper queries
+- Automated the export of records to PDF, replacing documents that were put together by hand
+  and saving time in the process
 - Build and maintain REST APIs in C# and ASP.NET Core for loyalty, rewards and marketplace
   platforms
 - Implement and evolve loyalty and rewards rules, keeping transactions and system flows
