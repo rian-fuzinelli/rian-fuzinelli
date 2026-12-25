@@ -87,6 +87,8 @@ I contributed to its development and production launch in 2025 as a full-stack d
 
 **Coaliza** · .NET Software Developer · Dec 2024 – Present
 
+- Cut product catalog response time from about **30 to 10 seconds** by eliminating N+1 queries
+  and improving SQL Server indexes and sorting in Dapper queries
 - Build and maintain REST APIs in C# and ASP.NET Core for loyalty, rewards and marketplace
   platforms
 - Implement and evolve loyalty and rewards rules, keeping transactions and system flows
