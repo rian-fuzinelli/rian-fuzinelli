@@ -22,28 +22,23 @@ Bachelor's degree in Computer Science.
 
 Outside work, I build open-source projects in the direction I want to keep growing into:
 modular monoliths, event-driven flows and systems that behave predictably when something
-fails. Design decisions, tests and known limitations stay in each repository. The four
-projects below are the ones I'd read first, in this order.
+fails. Design decisions, tests and known limitations stay in each repository. Below, I start
+with a team project running in production, followed by three I built on my own.
 
-## Subscribely
+## SINPROBAU
 
-**[github.com/rianfuzinelli/Subscribely](https://github.com/rianfuzinelli/Subscribely)**
-· MIT
+**[sinprobauru.com.br](https://sinprobauru.com.br/)**
+· in production · university extension project
 
-Solo-built project. A multi-tenant subscription and billing system for SaaS: free trials,
-automatic renewals, prorated plan changes, usage limits, and failed-payment retries after
-1, 3 and 7 days before access is suspended. It is a modular monolith in .NET 10 with a
-Next.js portal, and architecture tests fail the build when a module reaches into another.
+Team project, built through UNISAGRADO. The institutional portal of the teachers' union of
+Bauru, Brazil, where teachers follow union news, look up the collective agreements for each
+level of education, apply for membership and access a virtual member card. The union
+manages its own content, and the portal runs on Laravel and MySQL.
 
-This is the project about consistency. Each customer has its own PostgreSQL database, so a
-query that forgets a filter cannot return another customer's product data. Invoices and
-the events that charge them are committed together through a transactional outbox, every
-consumer is idempotent, and charges carry an idempotency key, so a retry after a crash or
-timeout does not charge twice. Quotas are counted in Redis with an atomic script.
-
-**300+ .NET tests** cover it. The integration tests run against real PostgreSQL, Redis and
-Mailpit containers and move the clock through whole scenarios: trial → invoice → failed
-payment → suspension → reactivation. The payment gateway is simulated.
+This is the project about real users. I contributed to its development and production
+launch in 2025 as a full-stack developer, taking part in testing, deployment, maintenance
+and continuous improvement. Unlike the solo projects below, it meant working with a team
+on software that an organization relies on.
 
 ## Pipely
 
@@ -95,6 +90,9 @@ input and output and warns if anything other than whitespace and keyword case ch
 
 ## Also public
 
+- **[Subscribely](https://github.com/rianfuzinelli/Subscribely)** — a multi-tenant
+  subscription and billing system in .NET 10, with one PostgreSQL database per customer, a
+  transactional outbox, idempotent charges and 300+ .NET tests.
 - **[RefitKeycloak](https://github.com/rianfuzinelli/RefitKeycloak)** — a .NET 10 API that
   validates Keycloak tokens and calls an external API through Refit, returning 502 or 504
   when that dependency fails; tested against a real Keycloak in a container.
