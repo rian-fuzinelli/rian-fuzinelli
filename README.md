@@ -1,95 +1,48 @@
-<p align="center">
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Rian Fuzinelli, backend .NET developer. A request goes from an API through an outbox and a queue to a worker." width="100%">
+  <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
+  <img src="assets/header.svg" alt="Rian Fuzinelli, Backend .NET Developer" width="100%">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rian-fuzinelli"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:riancaiofuzinelli12@gmail.com"><img src="https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/São_Paulo,_Brazil-30363D?style=for-the-badge" alt="São Paulo, Brazil">
+<a href="mailto:riancaiofuzinelli12@gmail.com"><img src="assets/contact-email.svg" alt="Email"></a>
+<a href="https://www.linkedin.com/in/rian-fuzinelli"><img src="assets/contact-linkedin.svg" alt="LinkedIn"></a>
 </p>
 
-## About me
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/about-phone.svg">
+  <img src="assets/about.svg" alt="I build and maintain the backend of business systems with C# and .NET: APIs, integrations, data persistence and process automation. In more than 2 years, I have worked on transactional systems, loyalty programs, incentive platforms and corporate web applications. My focus is turning complex business rules into software that stays secure, tested and easy to change. Current focus: Building scalable .NET systems, Improving system architecture, Exploring AI in software." width="100%">
+</picture>
+</p>
 
-I'm a backend .NET developer at **Coaliza**, working remotely from Brazil. I turn complex business rules into APIs that stay consistent and are easy to maintain.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/skills-phone.svg">
+  <img src="assets/skills.svg" alt="Technical skills: C#, .NET, ASP.NET Core, EF Core, TypeScript, React, SQL Server, PostgreSQL, MongoDB, Redis, RabbitMQ, Kafka, SignalR, Docker, AWS, Azure DevOps, Git, Clean Architecture, DDD, SOLID." width="100%">
+</picture>
+</p>
 
-- **Work:** REST APIs, rewards engines for loyalty programs, and SQL Server data modelling and query tuning.
-- **Own projects:** billing, webhooks and workflow automation, where failures and retries have to be handled well.
-- **Studying:** bachelor's degree in Computer Science at UNISAGRADO.
-
-## Experience
-
-**Coaliza** · Backend .NET Developer · *current*<br>
-Business rules for rewards engines, REST APIs in a modular monolith, SQL Server and delivery pipelines in Azure DevOps.
-
-**UPPER** · Backend .NET Developer<br>
-Loyalty and incentive programs, REST APIs, routines integrated with AWS services and deployments with Docker.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/experience-phone.svg">
+  <img src="assets/experience.svg" alt="Professional experience. Coaliza, Backend .NET Developer, Dec 2024 – Present: Build and maintain REST APIs in a modular monolith, develop the business rules of rewards engines, optimize SQL Server queries and work with Azure DevOps pipelines. UPPER, Backend .NET Developer (by Coaliza), Dec 2024 – Oct 2026: Built REST APIs and rules for loyalty and incentive programs, maintained routines integrated with AWS services and deployed applications with Docker. UNISAGRADO, Full-Stack Developer (extension projects), Feb 2025 – Nov 2025: Helped launch two web applications in production, with API responses about 30% faster. LL Tecnologia Solar, Technology Intern, Jul 2024 – Oct 2024: Supported customers, prepared quotes and tracked requests." width="100%">
+</picture>
+</p>
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/rian-fuzinelli/Subscribely"><img src="assets/project-subscribely.svg" alt="Subscribely: Subscription billing for SaaS, with one database per customer. .NET 10, PostgreSQL, Redis."></a>
+<a href="https://github.com/rian-fuzinelli/RelayFox"><img src="assets/project-relayfox.svg" alt="RelayFox: Lab to capture, mock and replay API requests and webhooks. .NET 10, SignalR, React."></a>
+<a href="https://github.com/rian-fuzinelli/Pipely"><img src="assets/project-pipely.svg" alt="Pipely: Workflow automation with a visual editor and .NET plugins. .NET 10, RabbitMQ, Next.js."></a>
+<a href="https://github.com/rian-fuzinelli/QueryLet"><img src="assets/project-querylet.svg" alt="QueryLet: SQL formatter for seven dialects. TypeScript, React, .NET 10."></a>
+</p>
 
-### [Subscribely](https://github.com/rian-fuzinelli/Subscribely)
-
-Subscription billing for SaaS: trials, proration, payment retries and usage limits, with a separate database for each customer.
-
-`.NET 10` `PostgreSQL` `Redis` `Hangfire` `Next.js`
-
-**[Read the architecture decisions →](https://github.com/rian-fuzinelli/Subscribely/blob/main/docs/architecture.md)**
-
-</td>
-<td width="50%" valign="top">
-
-### [RelayFox](https://github.com/rian-fuzinelli/RelayFox)
-
-A self-hosted lab for HTTP APIs and webhooks: capture, inspect, mock and replay requests on a real-time timeline.
-
-`.NET 10` `SignalR` `PostgreSQL` `Redis` `React`
-
-**More than 600 automated tests**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Pipely](https://github.com/rian-fuzinelli/Pipely)
-
-Self-hosted workflow automation with a visual editor, scheduling, live runs and .NET plugins.
-
-`.NET 10` `RabbitMQ` `SignalR` `SQLite` `Next.js`
-
-**[Try the playground →](https://rian-fuzinelli.github.io/Pipely/)**
-
-</td>
-<td width="50%" valign="top">
-
-### [QueryLet](https://github.com/rian-fuzinelli/QueryLet)
-
-A SQL formatter for seven dialects that checks its own output, so your query never changes meaning.
-
-`TypeScript` `React` `CodeMirror` `.NET 10`
-
-**[Use it online →](https://rian-fuzinelli.github.io/QueryLet/)**
-
-</td>
-</tr>
-</table>
-
-## Tech stack
-
-**Backend**<br>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#"> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core"> <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square" alt="Entity Framework Core"> <img src="https://img.shields.io/badge/RabbitMQ-B84A00?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
-
-**Data**<br>
-<img src="https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square" alt="SQL Server"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Redis-B3261E?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-
-**Cloud and delivery**<br>
-<img src="https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square" alt="Azure DevOps"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/GitHub_Actions-1F6FEB?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-
-**Front end**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/education-phone.svg">
+  <img src="assets/education.svg" alt="Education. UNISAGRADO, Bachelor&#x27;s degree in Computer Science, 2025 – 2028, in progress. ETEC Comendador João Rays, Technical course in Systems Development, 2023 – 2024. Engineering interests: Backend architecture and system design, Distributed systems and scalability, Database performance, Automated testing and software quality, Cloud infrastructure and CI/CD." width="100%">
+</picture>
+</p>
