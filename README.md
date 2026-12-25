@@ -5,11 +5,11 @@
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,tailwind,vite" height="32" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,html,css,react,nextjs,tailwind,vite,nodejs" height="32" alt="C#, .NET, TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Node.js">
     <br>
-    <img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,bitbucket,postman,visualstudio,rider" height="32" alt="Docker, AWS, Git, GitHub, GitHub Actions, Bitbucket, Postman, Visual Studio, Rider">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,vercel,git,github,githubactions,bitbucket,postman,bash,powershell,vscode,visualstudio,rider,figma&perline=16" height="32" alt="Docker, Kubernetes, AWS, Azure, Vercel, Git, GitHub, GitHub Actions, Bitbucket, Postman, Bash, PowerShell, VS Code, Visual Studio, Rider, Figma">
     <br>
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
 </p>
 
 2+ years building corporate systems in C# and .NET. Today I work on loyalty, rewards and
@@ -147,15 +147,16 @@ input and output and warns if anything other than whitespace and keyword case ch
 ## Stack
 
 - **Primary:** C#/.NET, ASP.NET Core, Entity Framework Core, Dapper
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Node.js, HTML, CSS, Tailwind CSS
 - **APIs:** REST, OpenAPI/Swagger, SignalR, webhooks
 - **Architecture:** Clean Architecture, modular monolith, Vertical Slice Architecture, DDD,
   event-driven, Outbox, ADR
-- **Data & messaging:** SQL Server, PostgreSQL, MongoDB, Redis, SQLite, RabbitMQ, Apache Kafka
+- **Data & messaging:** SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ,
+  Apache Kafka
 - **Testing:** xUnit, Moq, Testcontainers, Vitest, Playwright, Postman, Hoppscotch
-- **Infra:** Docker, AWS, Azure DevOps, GitHub Actions, CI/CD
+- **Infra:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions, CI/CD, Vercel
 - **Practices:** SOLID, Clean Code, Design Patterns, Scrum
-- **Tooling:** Git, GitHub, Bitbucket, Visual Studio, Rider
+- **Tooling:** Git, GitHub, Bitbucket, Visual Studio, Rider, VS Code, Bash, PowerShell, Figma
 
 ## What I Think About
 
