@@ -8,13 +8,19 @@ São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzin
     <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,postgres,redis,rabbitmq,kafka,docker,aws,azure,githubactions" height="32" alt="C#, .NET, TypeScript, React, PostgreSQL, Redis, RabbitMQ, Kafka, Docker, AWS, Azure, GitHub Actions">
 </p>
 
-I build .NET backends for loyalty, rewards and marketplace platforms at Coaliza, where
-transactions and balances have to stay consistent. There, I cut the response time of a
-product catalog from about **25 to 7 seconds**.
+Building .NET backends for platforms where transactions and balances have to add up:
+loyalty, rewards and marketplace systems at Coaliza, from business rules and REST APIs to
+SQL Server performance — including a product catalog whose response time went from about
+**25 to 7 seconds** — plus two web applications launched in production through UNISAGRADO.
+In this kind of system, consistency, data integrity and predictable behavior come before
+clever code: a wrong points balance is a broken promise to a customer, not a cosmetic bug.
 
-Outside work, I build open-source systems that behave predictably when something fails:
-modular monoliths, queues and event-driven flows. Three of them come first below, followed
-by a team project running in production.
+Coaliza's applications run on AWS, Docker and microservices. Outside work, I go deeper into
+the problems I find most interesting — modular monoliths, event-driven flows and systems
+that recover from failure — through open-source projects, built the way I'd want them in
+production: design decisions written down, performance claims backed by measurements, and
+known limitations documented instead of hidden. The first three projects below are my own,
+in the order I'd suggest reading them; the fourth is a team project running in production.
 
 ## Pipely
 
