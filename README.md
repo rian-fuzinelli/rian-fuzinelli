@@ -149,6 +149,11 @@ development and testing to deployment and maintenance.
 - Built reusable React components and standardized the interface, and restructured API requests
   and responses around REST conventions, the work behind the gains cited at the top
 
+**LL Tecnologia Solar** · IT Intern · Jul 2024 – Oct 2024
+
+- Worked directly with clients, from first contact and quotes to follow-up on their requests,
+  aligning needs and deadlines with the internal teams
+
 ## Education & Community
 
 - **Bachelor's degree in Computer Science** · UNISAGRADO · 2025 – 2028 (expected).
