@@ -33,8 +33,8 @@ in the order I'd suggest reading them; the fourth is a team project running in p
 
 **[github.com/rianfuzinelli/Pipely](https://github.com/rianfuzinelli/Pipely)**
 
-Solo-built project. A self-hosted workflow automation tool: you draw a flow on a visual
-canvas, publish it as an immutable version, and it runs on a schedule, a folder change, a
+Solo-built project. A self-hosted workflow automation tool: you [draw a flow on a visual
+canvas](https://rianfuzinelli.github.io/Pipely/), publish it as an immutable version, and it runs on a schedule, a folder change, a
 webhook or a click. The API saves each execution before queueing it on RabbitMQ, and a
 separate .NET 10 Worker walks the graph in topological order, recording the input, output
 and logs of every node and streaming progress to a Next.js interface over SignalR.
@@ -58,8 +58,8 @@ over 100 sequential runs.
 
 **[github.com/rianfuzinelli/RelayFox](https://github.com/rianfuzinelli/RelayFox)**
 
-Solo-built project. A self-hostable lab for testing, monitoring and debugging HTTP APIs and
-webhooks: public inboxes that capture any request byte for byte, a request studio, a
+Solo-built project. A self-hostable [lab for testing, monitoring and debugging HTTP APIs and
+webhooks](https://rianfuzinelli.github.io/RelayFox/): public inboxes that capture any request byte for byte, a request studio, a
 rule-based mock server, replay against your own machine, and a real-time timeline that links
 each event to what it caused. .NET 10 and PostgreSQL on the backend, React 19 and TypeScript
 on the frontend.
@@ -83,7 +83,7 @@ redirect to another origin. Secrets are encrypted at rest and masked in the hist
 **[github.com/rianfuzinelli/QueryLet](https://github.com/rianfuzinelli/QueryLet)**
 
 Solo-built project. A SQL formatter for seven dialects, including T-SQL, PostgreSQL and
-PL/SQL, that runs entirely in the browser: formatting happens in a Web Worker, and the SQL
+PL/SQL, that [runs entirely in the browser](https://rianfuzinelli.github.io/QueryLet/): formatting happens in a Web Worker, and the SQL
 never leaves your machine. Built with React 19 and TypeScript, with an optional .NET 10 API
 for saving and sharing queries.
 
