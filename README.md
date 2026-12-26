@@ -1,15 +1,13 @@
 # Rian Fuzinelli
 
-**Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET · TypeScript**
+**Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET**
 
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,nodejs,tailwind,vite,vitest" height="32" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, Vite, Vitest">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,react,postgres,mongodb,rabbitmq,kafka" height="32" alt="C#, .NET, React, PostgreSQL, MongoDB, RabbitMQ, Kafka">
     <br>
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,githubactions,git,github,bitbucket,postman,visualstudio,rider,vscode" height="32" alt="Docker, Kubernetes, AWS, Azure, GitHub Actions, Git, GitHub, Bitbucket, Postman, Visual Studio, Rider, VS Code">
-    <br>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
+    <img src="https://skillicons.dev/icons?i=docker,aws,git,github,bitbucket,postman" height="32" alt="Docker, AWS, Git, GitHub, Bitbucket, Postman">
 </p>
 
 Building .NET backends for platforms where transactions and balances have to add up:
@@ -160,13 +158,15 @@ development and testing to deployment and maintenance.
 
 ## Stack
 
-- **At work:** C#/.NET, ASP.NET Core, Dapper, SQL Server, Docker, AWS, Azure DevOps, Bitbucket
-- **In my open-source projects:** .NET 10, Entity Framework Core, SignalR, PostgreSQL, Redis,
-  SQLite, RabbitMQ, Hangfire, TypeScript, React 19, Next.js, GitHub Actions
-- **Architecture:** modular monolith, Clean Architecture, Vertical Slice Architecture, DDD,
-  event-driven, Outbox, ADRs
-- **Testing:** xUnit, Moq, Testcontainers, NetArchTest, Vitest, Playwright
-- **Also in my toolkit:** Apache Kafka, MongoDB, MySQL, Kubernetes, Azure
+- **Backend:** C#, .NET, ASP.NET Core, REST APIs, Entity Framework Core, Dapper
+- **Architecture:** Clean Architecture, modular monolith, Vertical Slice Architecture,
+  Domain-Driven Design
+- **Data:** SQL Server, PostgreSQL, MongoDB
+- **Messaging:** Apache Kafka, RabbitMQ
+- **Frontend:** React
+- **Testing & tools:** xUnit, Moq, Hoppscotch, Postman
+- **Cloud & DevOps:** Docker, AWS, Azure DevOps, CI/CD, Git, GitHub, Bitbucket
+- **Practices:** SOLID, design patterns, Clean Code, Scrum
 
 ## AI Tooling & Continuous Learning
 
