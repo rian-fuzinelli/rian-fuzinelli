@@ -154,9 +154,31 @@ testing, deployment, maintenance and continuous improvement.
 
 ## Education & Community
 
-- **Bachelor's degree in Computer Science**, UNISAGRADO — Jan 2025 – Dec 2028 (expected)
-- **Technical degree in Systems Development**, ETEC Comendador João Rays — Jul 2023 – Dec 2024
-- University research, volunteer extension projects and VI SITEC (Technology Week)
+**Bachelor's degree in Computer Science** · UNISAGRADO · Jan 2025 – Dec 2028 (expected)
+
+- **Undergraduate research (Iniciação Científica)** in software engineering and applied
+  technology
+- **VI SITEC (Technology Week):** presented work and helped organize the event
+- **Extension projects:** software for real organizations in the region, with the SINPROBAU
+  portal for the teachers' union of Bauru and the trilingual website of
+  [Zetec](https://rianfuzinelli.github.io/ZETEC/), an accounting office
+
+**Technical degree in Systems Development** · ETEC Comendador João Rays · Jul 2023 – Dec 2024
+
+- Where I started with C#, building web applications and APIs, alongside databases and
+  front-end development
+
+**FDevs, back-end track** · UPPER · completed
+
+- Training program in C#, SOLID, MVC and relational databases, with practical challenges
+
+**Selected courses**
+
+- **Azure Data Fundamentals: Explore non-relational data in Azure** — Microsoft Learn, 2026
+- **[Docker for .NET Developer](https://udemy-certificate.s3.amazonaws.com/image/UC-6e1c6ca5-2269-40eb-a076-2607c027b42a.jpg)**
+  — Udemy, 2025
+- **[Generative AI for .NET Developers with Google AI](https://udemy-certificate.s3.amazonaws.com/image/UC-dc5b7636-3ca8-4329-838d-66257284480e.jpg)**
+  — Udemy, 2025
 
 ## Stack
 
