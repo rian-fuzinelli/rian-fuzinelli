@@ -32,7 +32,6 @@ in the order I'd suggest reading them; the fourth is a team project running in p
 ## Pipely
 
 **[github.com/rianfuzinelli/Pipely](https://github.com/rianfuzinelli/Pipely)**
-· MIT · [live playground](https://rianfuzinelli.github.io/Pipely/)
 
 Solo-built project. A self-hosted workflow automation tool: you draw a flow on a visual
 canvas, publish it as an immutable version, and it runs on a schedule, a folder change, a
@@ -58,7 +57,6 @@ over 100 sequential runs.
 ## RelayFox
 
 **[github.com/rianfuzinelli/RelayFox](https://github.com/rianfuzinelli/RelayFox)**
-· MIT · [live page](https://rianfuzinelli.github.io/RelayFox/)
 
 Solo-built project. A self-hostable lab for testing, monitoring and debugging HTTP APIs and
 webhooks: public inboxes that capture any request byte for byte, a request studio, a
@@ -83,7 +81,6 @@ redirect to another origin. Secrets are encrypted at rest and masked in the hist
 ## QueryLet
 
 **[github.com/rianfuzinelli/QueryLet](https://github.com/rianfuzinelli/QueryLet)**
-· MIT · [use it online](https://rianfuzinelli.github.io/QueryLet/)
 
 Solo-built project. A SQL formatter for seven dialects, including T-SQL, PostgreSQL and
 PL/SQL, that runs entirely in the browser: formatting happens in a Web Worker, and the SQL
@@ -106,7 +103,6 @@ limitations are listed in the README.
 ## SINPROBAU
 
 **[sinprobauru.com.br](https://sinprobauru.com.br/)**
-· in production · university extension project
 
 Team project, built through UNISAGRADO. The institutional portal of the teachers' union of
 Bauru, Brazil, running on Laravel and MySQL. Teachers follow union news, look up the
