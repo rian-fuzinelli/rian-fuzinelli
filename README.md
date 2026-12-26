@@ -5,7 +5,11 @@
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,postgres,redis,rabbitmq,kafka,docker,aws,azure,githubactions" height="32" alt="C#, .NET, TypeScript, React, PostgreSQL, Redis, RabbitMQ, Kafka, Docker, AWS, Azure, GitHub Actions">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,html,css,react,nextjs,nodejs,tailwind,vite,vitest" height="32" alt="C#, .NET, TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, Tailwind CSS, Vite, Vitest">
+    <br>
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,githubactions,git,github,bitbucket,postman,visualstudio,rider,vscode" height="32" alt="Docker, Kubernetes, AWS, Azure, GitHub Actions, Git, GitHub, Bitbucket, Postman, Visual Studio, Rider, VS Code">
+    <br>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
 </p>
 
 Building .NET backends for platforms where transactions and balances have to add up:
@@ -185,10 +189,12 @@ testing, deployment, maintenance and continuous improvement.
 - **Backend:** C#/.NET, ASP.NET Core, Entity Framework Core, Dapper, SignalR
 - **Architecture:** modular monolith, Clean Architecture, Vertical Slice Architecture, DDD,
   event-driven, Outbox
-- **Data & messaging:** SQL Server, PostgreSQL, MongoDB, Redis, RabbitMQ, Apache Kafka
-- **Testing:** xUnit, Moq, Testcontainers, Playwright
+- **Data & messaging:** SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ,
+  Apache Kafka
+- **Testing:** xUnit, Moq, Testcontainers, Vitest, Playwright, Postman
 - **Cloud & delivery:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions
-- **Frontend:** TypeScript, React, Next.js
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Node.js, HTML, CSS, Tailwind CSS, Vite
+- **Tooling:** Git, GitHub, Bitbucket, Visual Studio, Rider, VS Code
 
 ## AI Tooling & Continuous Learning
 
