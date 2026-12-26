@@ -109,7 +109,9 @@ membership through a multi-step form and access a virtual member card.
 
 This is the project about software an organization depends on. Where the three above are mine
 from the first commit, this one meant working in a team, on a system with real members behind
-it. I worked on it as a full-stack developer through its 2025 production launch, from
+it. I built the partner benefits page, where members browse discounts across 13 categories,
+from health and education to leisure, and changed the PHP back end to resolve the CORS errors
+its endpoints had been hitting. I also took part in the 2025 production launch, from
 development and testing to deployment and maintenance.
 
 ## Also public
@@ -134,6 +136,8 @@ development and testing to deployment and maintenance.
   rules behind them, on a platform where one defect can reach more than one client
 - Model SQL Server data with integrity first, so points and transactions stay consistent as
   the rules change
+- Set up sandbox databases for clients that did not have one yet, so changes are validated in
+  staging before they are deployed to production
 - Ship through Azure DevOps and CI/CD pipelines, and support the applications running on AWS
   and Docker
 
@@ -148,9 +152,8 @@ development and testing to deployment and maintenance.
 ## Education & Community
 
 - **Bachelor's degree in Computer Science** · UNISAGRADO · 2025 – 2028 (expected).
-  Undergraduate research (Iniciação Científica), work presented at VI SITEC, the Technology
-  Week I also helped organize, and extension projects delivered to real organizations:
-  SINPROBAU and Zetec
+  Extension projects delivered to real organizations, SINPROBAU and Zetec, and work presented
+  at VI SITEC, the Technology Week I also helped organize
 - **Technical degree in Systems Development** · ETEC Comendador João Rays · 2023 – 2024
 - **FDevs, back-end track** · UPPER · C#, SOLID, MVC and relational databases
 - **Selected courses:** Azure Data Fundamentals: Explore non-relational data in Azure
