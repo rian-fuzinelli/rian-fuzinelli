@@ -1,13 +1,15 @@
 # Rian Fuzinelli
 
-**Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET**
+**Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET · TypeScript**
 
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,react,postgres,mongodb,rabbitmq,kafka" height="32" alt="C#, .NET, React, PostgreSQL, MongoDB, RabbitMQ, Kafka">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,tailwind,vite" height="32" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite">
     <br>
     <img src="https://skillicons.dev/icons?i=docker,aws,git,github,bitbucket,postman" height="32" alt="Docker, AWS, Git, GitHub, Bitbucket, Postman">
+    <br>
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,rabbitmq,kafka" height="32" alt="PostgreSQL, MongoDB, RabbitMQ, Kafka">
 </p>
 
 Building .NET backends for platforms where transactions and balances have to add up:
@@ -163,7 +165,7 @@ development and testing to deployment and maintenance.
   Domain-Driven Design
 - **Data:** SQL Server, PostgreSQL, MongoDB
 - **Messaging:** Apache Kafka, RabbitMQ
-- **Frontend:** React
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite
 - **Testing & tools:** xUnit, Moq, Hoppscotch, Postman
 - **Cloud & DevOps:** Docker, AWS, Azure DevOps, CI/CD, Git, GitHub, Bitbucket
 - **Practices:** SOLID, design patterns, Clean Code, Scrum
