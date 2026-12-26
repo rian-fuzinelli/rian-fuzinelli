@@ -159,13 +159,13 @@ testing, deployment, maintenance and continuous improvement.
 - **Undergraduate research (Iniciação Científica)** in software engineering and applied
   technology
 - **VI SITEC (Technology Week):** presented work and helped organize the event
-- **Extension projects:** software for real organizations in the region, with the SINPROBAU
+- **Extension projects:** software for real organizations in São Paulo state: the SINPROBAU
   portal for the teachers' union of Bauru and the trilingual website of
   [Zetec](https://rianfuzinelli.github.io/ZETEC/), an accounting office
 
 **Technical degree in Systems Development** · ETEC Comendador João Rays · Jul 2023 – Dec 2024
 
-- Where I started with C#, building web applications and APIs, alongside databases and
+- Web applications and APIs in C#, alongside databases and
   front-end development
 
 **FDevs, back-end track** · UPPER · completed
