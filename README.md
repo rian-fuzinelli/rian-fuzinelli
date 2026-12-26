@@ -5,7 +5,7 @@
 São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,html,css,react,nextjs,nodejs,tailwind,vite,vitest" height="32" alt="C#, .NET, TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, Tailwind CSS, Vite, Vitest">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,nodejs,tailwind,vite,vitest" height="32" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, Vite, Vitest">
     <br>
     <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,githubactions,git,github,bitbucket,postman,visualstudio,rider,vscode" height="32" alt="Docker, Kubernetes, AWS, Azure, GitHub Actions, Git, GitHub, Bitbucket, Postman, Visual Studio, Rider, VS Code">
     <br>
@@ -22,12 +22,12 @@ consistency, data integrity and predictable behavior come before clever code: a 
 balance is a broken promise to a customer, not a cosmetic bug.
 
 Coaliza's platform is multi-tenant and runs on AWS and Docker, so every change has to be safe
-for more than one client at a time. Outside work, I go deeper into
-the problems I find most interesting — modular monoliths, event-driven flows and systems
-that recover from failure — through open-source projects, built the way I'd want them in
-production: design decisions written down, performance claims backed by measurements, and
-known limitations documented instead of hidden. The first three projects below are my own,
-in the order I'd suggest reading them; the fourth is a team project running in production.
+for more than one client at a time. My open-source projects take the same concerns further,
+into modular monoliths, event-driven flows and systems that recover from failure. They follow
+the rules I expect of production code: design decisions written down, performance claims backed
+by measurements, and known limitations documented instead of hidden. The first three projects
+below are my own, in the order I'd suggest reading them; the fourth is a team project running
+in production.
 
 ## Pipely
 
@@ -107,80 +107,71 @@ Bauru, Brazil, running on Laravel and MySQL. Teachers follow union news, look up
 collective agreements for five categories, from basic to higher education, apply for
 membership through a multi-step form and access a virtual member card.
 
-This is the project about real users. Where the three above are mine from the first commit,
-this one meant working with a team on software that an organization relies on. I contributed
-to its development and production launch in 2025 as a full-stack developer, taking part in
-testing, deployment, maintenance and continuous improvement.
+This is the project about software an organization depends on. Where the three above are mine
+from the first commit, this one meant working in a team, on a system with real members behind
+it. I worked on it as a full-stack developer through its 2025 production launch, from
+development and testing to deployment and maintenance.
 
 ## Also public
 
 - **[Subscribely](https://github.com/rianfuzinelli/Subscribely)** — multi-tenant subscription
-  billing in .NET 10: one PostgreSQL database per customer, a transactional outbox,
-  idempotent charges and 300+ .NET tests.
+  billing in .NET 10, with one PostgreSQL database per customer. A transactional outbox commits
+  each invoice together with the event that charges it, and idempotency keys let a charge
+  interrupted by a crash or a timeout be sent again without billing twice. **326 .NET tests**,
+  including full scenarios from trial to failed payment, suspension and reactivation.
 - **[RefitKeycloak](https://github.com/rianfuzinelli/RefitKeycloak)** — a .NET 10 API that
   validates Keycloak tokens, tested against a real Keycloak in a container.
 - **[Draftlet](https://github.com/rianfuzinelli/Draftlet)** — a local-first Markdown editor
   that runs in the browser. [Try it](https://rianfuzinelli.github.io/Draftlet/).
-- **[e-commerce-platform](https://github.com/rianfuzinelli/e-commerce-platform)** — a product
-  catalog API in .NET 10, the first module of a platform in progress.
 
 ## Production Context
 
 **Coaliza** · .NET Software Developer · Dec 2024 – Present
 
-- Eliminated N+1 queries and improved SQL Server indexes and sorting in Dapper queries, the
-  work behind the catalog result above
-- Build and maintain REST APIs in C# and ASP.NET Core, and evolve the business rules of
-  loyalty, rewards and marketplace platforms
-- Model data and optimize SQL Server queries for integrity, performance and reliability
-- Deliver through Azure DevOps and CI/CD pipelines
+- Made product catalog responses roughly **3.5x faster** by eliminating N+1 queries and
+  improving the SQL Server indexes and sorting behind the Dapper queries
+- Build REST APIs in C# and ASP.NET Core and evolve the loyalty, rewards and marketplace
+  rules behind them, on a platform where one defect can reach more than one client
+- Model SQL Server data with integrity first, so points and transactions stay consistent as
+  the rules change
+- Ship through Azure DevOps and CI/CD pipelines, and support the applications running on AWS
+  and Docker
 
 **UNISAGRADO** · Full-Stack Software Developer · Feb 2025 – Nov 2025
 
-- Helped launch the SINPROBAU portal and the trilingual website of
-  [Zetec Serviços Contábeis](https://rianfuzinelli.github.io/ZETEC/), an accounting office
-  ([code](https://github.com/rianfuzinelli/ZETEC))
+- Helped take two applications from development to production: the SINPROBAU portal and the
+  trilingual website of [Zetec Serviços Contábeis](https://rianfuzinelli.github.io/ZETEC/), an
+  accounting office ([code](https://github.com/rianfuzinelli/ZETEC))
+- Built reusable React components and standardized the interface, and restructured API requests
+  and responses around REST conventions, the work behind the gains cited at the top
 
 ## Education & Community
 
-**Bachelor's degree in Computer Science** · UNISAGRADO · Jan 2025 – Dec 2028 (expected)
-
-- **Undergraduate research (Iniciação Científica)** in software engineering and applied
-  technology
-- **VI SITEC (Technology Week):** presented work and helped organize the event
-- **Extension projects:** the SINPROBAU portal and the Zetec website
-
-**Technical degree in Systems Development** · ETEC Comendador João Rays · Jul 2023 – Dec 2024
-
-- Web applications and APIs in C#, alongside databases and
-  front-end development
-
-**FDevs, back-end track** · UPPER · completed
-
-- Training program in C#, SOLID, MVC and relational databases, with practical challenges
-
-**Selected courses**
-
-- **Azure Data Fundamentals: Explore non-relational data in Azure** — Microsoft Learn, 2026
-- **[Docker for .NET Developer](https://udemy-certificate.s3.amazonaws.com/image/UC-6e1c6ca5-2269-40eb-a076-2607c027b42a.jpg)**
-  — Udemy, 2025
-- **[Generative AI for .NET Developers with Google AI](https://udemy-certificate.s3.amazonaws.com/image/UC-dc5b7636-3ca8-4329-838d-66257284480e.jpg)**
-  — Udemy, 2025
+- **Bachelor's degree in Computer Science** · UNISAGRADO · 2025 – 2028 (expected).
+  Undergraduate research (Iniciação Científica), work presented at VI SITEC, the Technology
+  Week I also helped organize, and extension projects delivered to real organizations:
+  SINPROBAU and Zetec
+- **Technical degree in Systems Development** · ETEC Comendador João Rays · 2023 – 2024
+- **FDevs, back-end track** · UPPER · C#, SOLID, MVC and relational databases
+- **Selected courses:** Azure Data Fundamentals: Explore non-relational data in Azure
+  (Microsoft Learn) ·
+  [Docker for .NET Developer](https://udemy-certificate.s3.amazonaws.com/image/UC-6e1c6ca5-2269-40eb-a076-2607c027b42a.jpg) ·
+  [Generative AI for .NET Developers with Google AI](https://udemy-certificate.s3.amazonaws.com/image/UC-dc5b7636-3ca8-4329-838d-66257284480e.jpg)
 
 ## Stack
 
-- **Backend:** C#/.NET, ASP.NET Core, Entity Framework Core, Dapper, SignalR
+- **At work:** C#/.NET, ASP.NET Core, Dapper, SQL Server, Docker, AWS, Azure DevOps, Bitbucket
+- **In my open-source projects:** .NET 10, Entity Framework Core, SignalR, PostgreSQL, Redis,
+  SQLite, RabbitMQ, Hangfire, TypeScript, React 19, Next.js, GitHub Actions
 - **Architecture:** modular monolith, Clean Architecture, Vertical Slice Architecture, DDD,
-  event-driven, Outbox
-- **Data & messaging:** SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ,
-  Apache Kafka
-- **Testing:** xUnit, Moq, Testcontainers, Vitest, Playwright, Postman
-- **Cloud & delivery:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions
+  event-driven, Outbox, ADRs
+- **Testing:** xUnit, Moq, Testcontainers, NetArchTest, Vitest, Playwright
+- **Also in my toolkit:** Apache Kafka, MongoDB, MySQL, Kubernetes, Azure
 
 ## AI Tooling & Continuous Learning
 
-Outside my day job, I spend time learning how to work well with AI-assisted engineering
-tools, mainly Claude Code, ChatGPT and Codex.
+Outside my day job, I work with AI-assisted engineering tools, mainly Claude Code, ChatGPT and
+Codex, and hold them to the same standard as any other part of the process.
 
 What interests me is less the prompt and more what surrounds it: reusable skills, agents with
 a clear scope, and instructions specific enough for a model to follow a project's conventions.
