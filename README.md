@@ -68,8 +68,7 @@ It is a modular monolith in vertical slices: nine modules, each owning its endpo
 and PostgreSQL schema, talking to each other only through contracts and in-process
 integration events. The timeline is built from those events instead of reading other modules'
 tables, and a unique index makes duplicate deliveries harmless. The TypeScript client is
-generated from the OpenAPI document, and CI fails when the two drift apart. SignalR scales out
-through a Redis backplane.
+generated from the OpenAPI document, and CI fails when the two drift apart.
 
 This is the project to read for security decisions. A tool that sends requests on a user's
 behalf is an SSRF risk, so checking the URL is not enough: the connection itself resolves DNS,
@@ -97,8 +96,7 @@ the kind of each segment, and the case is pinned by a test.
 The API keeps four modules in a single PostgreSQL database, so deleting an account removes
 queries, collections and share links in one transaction; an architecture test fails the build
 if a module reaches past another's contracts. It has 230 tests, 106 of them integration tests
-on real PostgreSQL. 9 ADRs record each decision with the alternatives rejected, and the known
-limitations are listed in the README.
+on real PostgreSQL. 9 ADRs record each decision with the alternatives rejected.
 
 ## SINPROBAU
 
@@ -107,8 +105,7 @@ limitations are listed in the README.
 Team project, built through UNISAGRADO. The institutional portal of the teachers' union of
 Bauru, Brazil, running on Laravel and MySQL. Teachers follow union news, look up the
 collective agreements for five categories, from basic to higher education, apply for
-membership through a multi-step form and access a virtual member card. The union publishes
-its own content through the portal.
+membership through a multi-step form and access a virtual member card.
 
 This is the project about real users. Where the three above are mine from the first commit,
 this one meant working with a team on software that an organization relies on. I contributed
@@ -126,31 +123,23 @@ testing, deployment, maintenance and continuous improvement.
   that runs in the browser. [Try it](https://rianfuzinelli.github.io/Draftlet/).
 - **[e-commerce-platform](https://github.com/rianfuzinelli/e-commerce-platform)** — a product
   catalog API in .NET 10, the first module of a platform in progress.
-- **[ZETEC](https://github.com/rianfuzinelli/ZETEC)** — the website of an accounting office in
-  three languages. [See it live](https://rianfuzinelli.github.io/ZETEC/).
 
 ## Production Context
 
 **Coaliza** · .NET Software Developer · Dec 2024 – Present
 
-- Cut product catalog response time from about **25 to 7 seconds** by eliminating N+1 queries
-  and improving SQL Server indexes and sorting in Dapper queries
-- Automated the export of records to PDF, replacing documents that were put together by hand
-  and saving time in the process
-- Build and maintain REST APIs in C# and ASP.NET Core for loyalty, rewards and marketplace
-  platforms
-- Implement and evolve loyalty and rewards rules, keeping transactions and system flows
-  consistent
+- Eliminated N+1 queries and improved SQL Server indexes and sorting in Dapper queries, the
+  work behind the catalog result above
+- Build and maintain REST APIs in C# and ASP.NET Core, and evolve the business rules of
+  loyalty, rewards and marketplace platforms
 - Model data and optimize SQL Server queries for integrity, performance and reliability
-- Support a multi-tenant platform on AWS and Docker, and deliver through Azure DevOps
-  and CI/CD pipelines
+- Deliver through Azure DevOps and CI/CD pipelines
 
 **UNISAGRADO** · Full-Stack Software Developer · Feb 2025 – Nov 2025
 
-- Helped launch **2 web applications** in production: the SINPROBAU portal and the website of
-  Zetec Serviços Contábeis
-- Improved API response performance by about **30%** and frontend component reuse by about
-  **20%**
+- Helped launch the SINPROBAU portal and the trilingual website of
+  [Zetec Serviços Contábeis](https://rianfuzinelli.github.io/ZETEC/), an accounting office
+  ([code](https://github.com/rianfuzinelli/ZETEC))
 
 ## Education & Community
 
@@ -159,9 +148,7 @@ testing, deployment, maintenance and continuous improvement.
 - **Undergraduate research (Iniciação Científica)** in software engineering and applied
   technology
 - **VI SITEC (Technology Week):** presented work and helped organize the event
-- **Extension projects:** software for real organizations in São Paulo state: the SINPROBAU
-  portal for the teachers' union of Bauru and the trilingual website of
-  [Zetec](https://rianfuzinelli.github.io/ZETEC/), an accounting office
+- **Extension projects:** the SINPROBAU portal and the Zetec website
 
 **Technical degree in Systems Development** · ETEC Comendador João Rays · Jul 2023 – Dec 2024
 
@@ -189,14 +176,11 @@ testing, deployment, maintenance and continuous improvement.
   Apache Kafka
 - **Testing:** xUnit, Moq, Testcontainers, Vitest, Playwright, Postman
 - **Cloud & delivery:** Docker, Kubernetes, AWS, Azure, Azure DevOps, GitHub Actions
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Node.js, HTML, CSS, Tailwind CSS, Vite
-- **Tooling:** Git, GitHub, Bitbucket, Visual Studio, Rider, VS Code
 
 ## AI Tooling & Continuous Learning
 
 Outside my day job, I spend time learning how to work well with AI-assisted engineering
-tools, mainly Claude Code, ChatGPT and Codex. The field changes quickly, so I treat it as
-something to practice and keep up with, not something to learn once.
+tools, mainly Claude Code, ChatGPT and Codex.
 
 What interests me is less the prompt and more what surrounds it: reusable skills, agents with
 a clear scope, and instructions specific enough for a model to follow a project's conventions.
